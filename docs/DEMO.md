@@ -117,3 +117,21 @@ Navigation	ls, cd, up, tree	Move and view directories
 File Operations	mkdir, touch, cp, mv, rm	Manage files and folders
 Search & Info	find, grep, stat	Locate and inspect files
 Utilities	help, exit	View help or quit program
+
+✅ Project Developed by:
+Udita Rath
+B.Tech – Computer Science & Engineering
+Bhubaneswar, India
+Capstone Project (Linux Systems Programming)
+
+---
+
+### ✅ What to Do Now
+1. Create a folder named **`docs`** in your project.  
+2. Inside it, create a new file **`DEMO.md`**.  
+3. Paste the *entire* content of the second block above.  
+4. Save the file, then push it to GitHub:
+   ```bash
+   git add docs/DEMO.md
+   git commit -m "Added final demo documentation"
+   git push origin main
